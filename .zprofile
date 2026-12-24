@@ -23,4 +23,6 @@ fi
 
 TMPPREFIX="${TMPDIR%/}/zsh"
 
-eval "$(/opt/homebrew/bin/brew shellenv zsh)"
+if [[ -e /opt/homebrew/bin/brew ]]; then
+  eval "$(/opt/homebrew/bin/brew shellenv zsh)"
+fi
